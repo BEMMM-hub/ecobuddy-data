@@ -1,0 +1,23 @@
+{
+  "gebouwd": "2027-01-02T15:29:25.842Z",
+  "locaties": 76072,
+  "tegels": 595,
+  "laadpunten": 196529,
+  "laadpuntenMetPrijs": 157213,
+  "toegangGekoppeld": 76072,
+  "toegang": {
+    "parkeren": {
+      "ONBEKEND": 45601,
+      "ON_STREET": 26829,
+      "PARKING_LOT": 3057,
+      "PARKING_GARAGE": 437,
+      "UNDERGROUND_GARAGE": 75,
+      "ON_DRIVEWAY": 51,
+      "ALONG_MOTORWAY": 22
+    },
+    "alleenKlanten": 1592,
+    "niet247": 264,
+    "locaties": 76072
+  },
+  "bron": "NDW DOT-NL (opendata.ndw.nu), ad-hoc prijzen volgens AFIR"
+}
